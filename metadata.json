@@ -1,0 +1,6 @@
+{
+  "name": "ELETROSOUZA",
+  "description": "Sistema de PDV e Gestão para Assistência Técnica de Eletrônicos com Ordens de Serviço, Estoque, Clientes e Caixa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
